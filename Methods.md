@@ -10,9 +10,6 @@
 * Clique Percolation
   * https://github.com/aaronmcdaid/MaximalCliques
   * GPLv3
-* Oslom
-  * https://sites.google.com/site/andrealancichinetti/software
-  * a package there says Oslom is GPL, but oslom.org 
 * ModularitySA
   * a version in lancichinetti_codes using GPL
 * SeqCliquePerc
@@ -28,6 +25,11 @@
   * https://sites.google.com/site/findcommunities/
   * No license
   * GPLv2 in igraph
+* Oslom (on http://oslom.org)
+  * no license is specified, and probably it is not intended to be free.
+* Oslom (old?)
+  * https://sites.google.com/site/andrealancichinetti/software
+  * a package there has gpl.txt (GPLv2) included, and Readme.pdf says all codes GPL, but web page says noncommercial.
 * Demon
   * http://www.michelecoscia.com/?page_id=42
   * No license
@@ -58,3 +60,10 @@
   * edge betweenness (returns dendogram)
   * spinglass (RB)
   * walktrap (Latapy, Pons)
+* Lancichinetti methods
+  * https://sites.google.com/site/andrealancichinetti/software
+  * Readme and license says GPLv2, but website says noncommercial
+  * modularity SA
+  * Oslom
+  * reka_et_al (label propagation)
+
