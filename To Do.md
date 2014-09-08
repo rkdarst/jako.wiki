@@ -8,6 +8,7 @@ Before release
   * Contact page
   * Terms of use/disclaimer of warranty
   * How to contribute
+* Footer on bottom with key links
 * Fill out all method documentation
  * Summary
  * License
