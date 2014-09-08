@@ -1,4 +1,3 @@
-
 Before release
 
 * Better dataset ID incrementer
@@ -8,6 +7,7 @@ Before release
   * About page: who is involved
   * Contact page
   * Terms of use/disclaimer of warranty
+  * How to contribute
 * Fill out all method documentation
  * Summary
  * License
@@ -24,8 +24,8 @@ Before release
  * Method requirements:
   * Ideal: AGPLv3
   * Minimum: any usage less than 1000 nodes.
-* Test queuing system
+* Test queuing system (time limits, why do you have to reload page, return sooner if it takes a while)
 * Add user account system
-* Add 
+  * configurable limits per user.
 * Add view for queuing system and dataset view
 * Add dataset cleanup functions
