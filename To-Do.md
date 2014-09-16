@@ -32,3 +32,4 @@ Before release
 * Add dataset cleanup functions
 * Compute time scales of different methods to use as time limits.
 * Add logging system
+* new CD objects for each CD submission.  This is needed in order to log all resources used.  Getting a CD object will return the most recent one.
