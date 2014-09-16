@@ -1,4 +1,4 @@
-Before release
+# Before release
 
 * Better dataset ID incrementer
 * Link URLs in docstrings
@@ -31,5 +31,9 @@ Before release
 * Add view for queuing system and dataset view
 * Add dataset cleanup functions
 * Compute time scales of different methods to use as time limits.
-* Add logging system
 * new CD objects for each CD submission.  This is needed in order to log all resources used.  Getting a CD object will return the most recent one.
+
+
+
+# Done
+* Add logging system
