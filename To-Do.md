@@ -31,3 +31,4 @@ Before release
 * Add view for queuing system and dataset view
 * Add dataset cleanup functions
 * Compute time scales of different methods to use as time limits.
+* Add logging system
