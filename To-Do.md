@@ -32,6 +32,7 @@
 * Add dataset cleanup functions
 * Compute time scales of different methods to use as time limits.
 * new CD objects for each CD submission.  This is needed in order to log all resources used.  Getting a CD object will return the most recent one.
+* Check that all upload formats can: read networks, process weights successfully, get correct node labels.
 
 
 
