@@ -1,7 +1,6 @@
 # Before release
 
-* Better dataset ID incrementer
-* Link URLs in docstrings
+
 * Documentation
   * Thanks page: projects with code, method writers, testers, reviewers
   * About page: who is involved
@@ -28,13 +27,15 @@
 * Test queuing system (time limits, why do you have to reload page, return sooner if it takes a while)
 * Add user account system
   * configurable limits per user.
-* Add view for queuing system and dataset view
-* Add dataset cleanup functions
+* Add administrator view for queuing system and dataset view
+* Add dataset cleanup functions (remove datasets after N days).
 * Compute time scales of different methods to use as time limits.
 * new CD objects for each CD submission.  This is needed in order to log all resources used.  Getting a CD object will return the most recent one.
-* Check that all upload formats can: read networks, process weights successfully, get correct node labels.
+* Check that all upload formats can: read networks, process weights successfully, get correct node labels. (make unit tests)
 
 
 
 # Done
 * Add logging system
+* Better dataset ID incrementer
+* Link URLs in docstrings
