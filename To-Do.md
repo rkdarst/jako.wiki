@@ -24,6 +24,7 @@
  * Method requirements:
   * Ideal: AGPLv3
   * Minimum: any usage less than 1000 nodes.
+* Remove non-functional methods.
 * Test queuing system (time limits, why do you have to reload page, return sooner if it takes a while)
 * Add user account system
   * configurable limits per user.
