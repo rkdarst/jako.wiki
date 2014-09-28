@@ -36,31 +36,31 @@
 
 
 * Dataset page
-** Dataset title: "new dataset" and then "Network $filename"
-** Hide CD runs until a network is uploaded
-** "KB bytes"
-** Make it always delete old network.
-** Table of network properties, and picture at the top - need mini-picture
-** Foldable sections?
-** Method semantics
-** 
-*** Each new run makes a new method page
-*** You have the ability to delete old runs easily from the main page
-*** Selecting a method in the drop-down displays a paragraph of what it's about.  Or a link to the methods page above.
-*** Categories of methods
+ * Dataset title: "new dataset" and then "Network $filename"
+ * Hide CD runs until a network is uploaded
+ * "KB bytes"
+ * Make it always delete old network.
+ * Table of network properties, and picture at the top - need mini-picture
+ * Foldable sections?
+ * Method semantics
+ * 
+  * Each new run makes a new method page
+  * You have the ability to delete old runs easily from the main page
+  * Selecting a method in the drop-down displays a paragraph of what it's about.  Or a link to the methods page above.
+  * Categories of methods
 
 * Method page 
-** Pretty display name - use that everywhere instead of the class name. (also on dataset page)
-** Move all docstrings to the bottom.
-** Remove options that are set in a child class that are only documented in the parent class.
-** In pcd, have the raw output be more descriptiove, say "command line", etc.
-** On the communities result, "Ran $name with $options on $ds.netfile_name".
-** Replace "Current community state: D" with something better.
-** Download: line split into two: one for text formats, then one for downloading graphs with attributes
-** Fix "0 minutes".
-** When there is only one layer, remove the outer <ul>.
-** Uppercase vs lowercase names?
-** In title, put "(Running)" or Done, etc, so you don't have to scroll to the bottom.
+ * Pretty display name - use that everywhere instead of the class name. (also on dataset page)
+ * Move all docstrings to the bottom.
+ * Remove options that are set in a child class that are only documented in the parent class.
+ * In pcd, have the raw output be more descriptiove, say "command line", etc.
+ * On the communities result, "Ran $name with $options on $ds.netfile_name".
+ * Replace "Current community state: D" with something better.
+ * Download: line split into two: one for text formats, then one for downloading graphs with attributes
+ * Fix "0 minutes".
+ * When there is only one layer, remove the outer <ul>.
+ * Uppercase vs lowercase names?
+ * In title, put "(Running)" or Done, etc, so you don't have to scroll to the bottom.
 
 # Done
 * Add logging system
