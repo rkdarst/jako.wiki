@@ -49,17 +49,17 @@
   * <s>Categories of methods</s>
 
 * Method page 
- * Pretty display name - use that everywhere instead of the class name. (also on dataset page)
- * Move all docstrings to the bottom.
- * Remove options that are set in a child class that are only documented in the parent class.
+ * <s>Pretty display name - use that everywhere instead of the class name.</s> (also on dataset page)
+ * <s>Move all docstrings to the bottom.</s>
+ * <s>Remove options that are set in a child class that are only documented in the parent class.</s>
  * In pcd, have the raw output be more descriptiove, say "command line", etc.
  * On the communities result, "Ran $name with $options on $ds.netfile_name".
- * Replace "Current community state: D" with something better.
+ * <s>Replace "Current community state: D" with something better.</s>
  * Download: line split into two: one for text formats, then one for downloading graphs with attributes
  * Fix "0 minutes".
- * When there is only one layer, remove the outer <ul>.
+ * <s>When there is only one layer, remove the outer \<ul\>.</s>
  * Uppercase vs lowercase names?
- * In title, put "(Running)" or Done, etc, so you don't have to scroll to the bottom.
+ * <s>In title, put "(Running)" or Done, etc, so you don't have to scroll to the bottom.</s>
 
 # Done
 * Add logging system
