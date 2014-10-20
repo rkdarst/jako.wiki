@@ -36,18 +36,17 @@
 
 
 * Dataset page
- * Dataset title: "new dataset" and then "Network $filename"
- * Hide CD runs until a network is uploaded
- * "KB bytes"
- * Make it always delete old network.
- * Table of network properties, and picture at the top - need mini-picture
+ * <s>Dataset title: "new dataset" and then "Network $filename"</s>
+ * <s>Hide CD runs until a network is uploaded</s>
+ * <s>"KB bytes"</s>
+ * <s>Make it always delete old network.</s>
+ * <s>Table of network properties</s>, and picture at the top - need mini-picture
  * Foldable sections?
  * Method semantics
- * 
   * Each new run makes a new method page
   * You have the ability to delete old runs easily from the main page
   * Selecting a method in the drop-down displays a paragraph of what it's about.  Or a link to the methods page above.
-  * Categories of methods
+  * <s>Categories of methods</s>
 
 * Method page 
  * Pretty display name - use that everywhere instead of the class name. (also on dataset page)
