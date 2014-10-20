@@ -52,10 +52,10 @@
  * <s>Pretty display name - use that everywhere instead of the class name.</s> (also on dataset page)
  * <s>Move all docstrings to the bottom.</s>
  * <s>Remove options that are set in a child class that are only documented in the parent class.</s>
- * In pcd, have the raw output be more descriptiove, say "command line", etc.
- * On the communities result, "Ran $name with $options on $ds.netfile_name".
+ * <s>In pcd, have the raw output be more descriptiove, say "command line", etc.</s>
+ * <s>On the communities result, "Ran $name with $options on $ds.netfile_name".</s>
  * <s>Replace "Current community state: D" with something better.</s>
- * Download: line split into two: one for text formats, then one for downloading graphs with attributes
+ * <s>Download: line split into two: one for text formats, then one for downloading graphs with attributes</s>
  * Fix "0 minutes".
  * <s>When there is only one layer, remove the outer \<ul\>.</s>
  * Uppercase vs lowercase names?
